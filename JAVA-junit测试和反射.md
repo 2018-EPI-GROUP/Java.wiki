@@ -51,9 +51,10 @@ Class类：用来描述所有字节码的共同特征特征和行为
 3 通过对象的方法:对象.getClass()---该方法在Object类中
      多用于对象获取字节码
 
-   使用Class对象：
-     获取功能
-       1获取成员变量们
+   使用Class对象：  
+获取功能    
+
+      1获取成员变量们  
          Field getField(String name)
          Field[] getFields():获取所有public修饰的变量
 
