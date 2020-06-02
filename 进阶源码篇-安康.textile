@@ -11,7 +11,8 @@ Dubbo源码
 必备技能：分布式基本理念了解；熟悉Zookeeper,redis,nasoc，eureka等常见注册中心使用，基本原理；熟悉Netty，etcd，Netty4等框架应用;
 协议：grpc,http，明白协议的本质；其他：集群相关概念，原理作用等，Filter的作用原理;JAVA基础并发，线程池，锁，IO，File熟悉；
 "Dubbo官网":http://dubbo.apache.org/
-"Dubbo源码解析-SPI.Dubbo可扩展机制原理":https://blog.csdn.net/akyj1021/article/details/106339118
-"Dubbo源码解析-Dubbo-Register-API":https://blog.csdn.net/akyj1021/article/details/106363798
-"Dubb源码解析-Dubbo-Register-ZookeeperRegister":https://blog.csdn.net/akyj1021/article/details/106372040
-"Dubbo源码解析-Dubbo-Register-RedisRegister":https://blog.csdn.net/akyj1021/article/details/106381159
+"Dubbo源码解析-SPI.Dubbo可扩展机制原理":https://blog.csdn.net/akyj1021/article/details/106339118   (dubbo对JDK SPI的扩展，Dubbo IOC源码)
+Dubbo注册模块
+"Dubbo源码解析-Dubbo-Register-API":https://blog.csdn.net/akyj1021/article/details/106363798     (dubbo对register的抽象)
+"Dubb源码解析-Dubbo-Register-ZookeeperRegister":https://blog.csdn.net/akyj1021/article/details/106372040  （如何实现基于Zookeeper注册）
+"Dubbo源码解析-Dubbo-Register-RedisRegister":https://blog.csdn.net/akyj1021/article/details/106381159  （如何实现基于redis实现注册)
