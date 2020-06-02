@@ -1,11 +1,11 @@
 Juc进阶源码&异步编程
 序言：对于JDk中进阶的锁，线程池源码，异步编程支持，源码细节导读；
 必备技能：对wait,notiy,Synchronized,join，Daemon等等基础概念以及应用应比较熟悉，熟知原理；volatile,threadLocl原理很熟悉；
-"JAVA并发包-AtomicInteger":https://blog.csdn.net/akyj1021/article/details/106436420（其他原子类实现原理相似）
-"JAVA-异步编程-线程和线程池实现异步编程,线程池源码导读":https://blog.csdn.net/akyj1021/article/details/106469660（线程池原理，理解后看定时任务的调度如何实现，可以自己设计：优先级队列（阻塞队列），如何比较（设计规则);
-"JAVA异步编程-JDK中FutureTask实践与原理":https://blog.csdn.net/akyj1021/article/details/106479993
-"JAVA并发编程-AQS原理&RenntrantLock源码导读":https://blog.csdn.net/akyj1021/article/details/106489026（可以自己探索readwriterlock)基于AQS实现
-"JAVA异步编程-JDK-CompletableFuture实践与原理":https://blog.csdn.net/akyj1021/article/details/106499327（框架中异步模型的常用组件）
+"JAVA并发包-AtomicInteger":https://blog.csdn.net/akyj1021/article/details/106436420     （其他原子类实现原理相似）
+"JAVA-异步编程-线程和线程池实现异步编程,线程池源码导读":https://blog.csdn.net/akyj1021/article/details/106469660  （线程池原理，理解后看定时任务的调度如何实现，可以自己设计：优先级队列（阻塞队列），如何比较（设计规则);
+"JAVA并发编程-AQS原理&RenntrantLock源码导读":https://blog.csdn.net/akyj1021/article/details/106489026 （可以自己探索readwriterlock)基于AQS实现
+"JAVA异步编程-JDK中FutureTask实践与原理":https://blog.csdn.net/akyj1021/article/details/106479993  
+"JAVA异步编程-JDK-CompletableFuture实践与原理":https://blog.csdn.net/akyj1021/article/details/106499327  （框架中异步模型的常用组件）
 Dubbo源码
 序言：近两周对dubbo所有模块源码进行导读
 必备技能：分布式基本理念了解；熟悉Zookeeper,redis,nasoc，eureka等常见注册中心使用，基本原理；熟悉Netty，etcd，Netty4等框架应用;
