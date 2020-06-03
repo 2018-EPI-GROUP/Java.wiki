@@ -1,4 +1,4 @@
-Juc进阶源码&异步编程
+*Juc进阶源码&异步编程*
 序言：对于JDk中进阶的锁，线程池源码，异步编程支持，源码细节导读；
 必备技能：对wait,notiy,Synchronized,join，Daemon等等基础概念以及应用应比较熟悉，熟知原理；volatile,threadLocl原理很熟悉；
 "JAVA并发包-AtomicInteger":https://blog.csdn.net/akyj1021/article/details/106436420     （其他原子类实现原理相似）
@@ -6,7 +6,7 @@ Juc进阶源码&异步编程
 "JAVA并发编程-AQS原理&RenntrantLock源码导读":https://blog.csdn.net/akyj1021/article/details/106489026 （可以自己探索readwriterlock)基于AQS实现
 "JAVA异步编程-JDK中FutureTask实践与原理":https://blog.csdn.net/akyj1021/article/details/106479993  
 "JAVA异步编程-JDK-CompletableFuture实践与原理":https://blog.csdn.net/akyj1021/article/details/106499327  （框架中异步模型的常用组件）
-Dubbo源码
+*Dubbo源码*
 序言：近两周对dubbo所有模块源码进行导读
 必备技能：分布式基本理念了解；熟悉Zookeeper,redis,nasoc，eureka等常见注册中心使用，基本原理；熟悉Netty，etcd，Netty4等框架应用;
 协议：grpc,http，明白协议的本质；其他：集群相关概念，原理作用等，Filter的作用原理;JAVA基础并发，线程池，锁，IO，File熟悉；
@@ -16,3 +16,6 @@ Dubbo注册模块
 "Dubbo源码解析-Dubbo-Register-API":https://blog.csdn.net/akyj1021/article/details/106363798     (dubbo对register的抽象)
 "Dubb源码解析-Dubbo-Register-ZookeeperRegister":https://blog.csdn.net/akyj1021/article/details/106372040  （如何实现基于Zookeeper注册）
 "Dubbo源码解析-Dubbo-Register-RedisRegister":https://blog.csdn.net/akyj1021/article/details/106381159  （如何实现基于redis实现注册)
+*Golang并发*
+序言：Go作为高并发的首选语言,探索其线程模型，相比其他语言JAVA,Python,c++对并发，异步的支持的优点；
+"Go线程模型&异步编程的能力":https://blog.csdn.net/akyj1021/article/details/106519373
